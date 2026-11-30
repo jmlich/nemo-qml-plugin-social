@@ -64,7 +64,7 @@ void TwitterTweetInterfacePrivate::finishedHandler()
     bool ok = false;
     QVariant responseDataVariant = ContentItemInterfacePrivate::parseReplyDataVariant(replyData, &ok);
     QVariantMap responseData;
-    if (responseDataVariant.type() == QVariant::Map) {
+    if (responseDataVariant.userType() == QMetaType::QVariantMap) {
         responseData = responseDataVariant.toMap();
     }
     if (!ok)

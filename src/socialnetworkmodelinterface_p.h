@@ -59,15 +59,15 @@ private:
 
     // Filters and sorters
     static void filters_append(QQmlListProperty<FilterInterface> *list, FilterInterface *filter);
-    static FilterInterface *filters_at(QQmlListProperty<FilterInterface> *list, int index);
+    static FilterInterface *filters_at(QQmlListProperty<FilterInterface> *list, QmlListIndex index);
     static void filters_clear(QQmlListProperty<FilterInterface> *list);
-    static int filters_count(QQmlListProperty<FilterInterface> *list);
+    static QmlListIndex filters_count(QQmlListProperty<FilterInterface> *list);
     QList<FilterInterface*> filters;
 
     static void sorters_append(QQmlListProperty<SorterInterface> *list, SorterInterface *sorter);
-    static SorterInterface *sorters_at(QQmlListProperty<SorterInterface> *list, int index);
+    static SorterInterface *sorters_at(QQmlListProperty<SorterInterface> *list, QmlListIndex index);
     static void sorters_clear(QQmlListProperty<SorterInterface> *list);
-    static int sorters_count(QQmlListProperty<SorterInterface> *list);
+    static QmlListIndex sorters_count(QQmlListProperty<SorterInterface> *list);
     QList<SorterInterface*> sorters;
 
     void resort();

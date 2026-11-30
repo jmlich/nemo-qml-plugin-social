@@ -122,7 +122,7 @@ QVariantMap ContentItemInterfacePrivate::parseReplyData(const QByteArray &replyD
         return QVariantMap();
     }
 
-    if (data.type() != QVariant::Map) {
+    if (data.userType() != QMetaType::QVariantMap) {
         *ok = false;
         return QVariantMap();
     }

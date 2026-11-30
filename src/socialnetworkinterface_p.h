@@ -48,6 +48,13 @@
 #include <QtNetwork/QSslError>
 #include <QtNetwork/QNetworkReply>
 
+// Index and count type of the QQmlListProperty callbacks
+#if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+typedef qsizetype QmlListIndex;
+#else
+typedef int QmlListIndex;
+#endif
+
 #define NODE_EXTRA_PAGING_PREVIOUS_KEY QLatin1String("previous")
 #define NODE_EXTRA_PAGING_NEXT_KEY QLatin1String("next")
 

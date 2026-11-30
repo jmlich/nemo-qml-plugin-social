@@ -240,7 +240,7 @@ void FacebookPhotoInterfacePrivate::emitPropertyChangeSignals(const QVariantMap 
         nameTags.clear();
         // Update with the new name_tag data
         // Only one entry
-        if (newNameTagsData.type() == QVariant::List) {
+        if (newNameTagsData.userType() == QMetaType::QVariantList) {
             QVariantList newNameTagsList = newNameTagsData.toList();
             if (newNameTagsList.count() == 1) {
                 QVariantList nameTagList = newNameTagsList.at(0).toList();
@@ -251,7 +251,7 @@ void FacebookPhotoInterfacePrivate::emitPropertyChangeSignals(const QVariantMap 
                     nameTags.append(nameTagInterface);
                 }
             }
-        } else if (newNameTagsData.type() == QVariant::Map) {
+        } else if (newNameTagsData.userType() == QMetaType::QVariantMap) {
             foreach (QVariant nameTagList, newNameTagsData.toMap()) {
                 foreach (QVariant nameTag, nameTagList.toList()) {
                     QVariantMap nameTagMap = nameTag.toMap();
@@ -390,7 +390,7 @@ void FacebookPhotoInterfacePrivate::tags_append(QQmlListProperty<FacebookPhotoTa
 }
 
 FacebookPhotoTagInterface * FacebookPhotoInterfacePrivate::tags_at(QQmlListProperty<FacebookPhotoTagInterface> *list,
-                                                                   int index)
+                                                                   QmlListIndex index)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface
@@ -412,7 +412,7 @@ void FacebookPhotoInterfacePrivate::tags_clear(QQmlListProperty<FacebookPhotoTag
     }
 }
 
-int FacebookPhotoInterfacePrivate::tags_count(QQmlListProperty<FacebookPhotoTagInterface> *list)
+QmlListIndex FacebookPhotoInterfacePrivate::tags_count(QQmlListProperty<FacebookPhotoTagInterface> *list)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface) {
@@ -432,7 +432,7 @@ void FacebookPhotoInterfacePrivate::name_tags_append(QQmlListProperty<FacebookNa
 }
 
 FacebookNameTagInterface * FacebookPhotoInterfacePrivate::name_tags_at(QQmlListProperty<FacebookNameTagInterface> *list,
-                                                                       int index)
+                                                                       QmlListIndex index)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface
@@ -454,7 +454,7 @@ void FacebookPhotoInterfacePrivate::name_tags_clear(QQmlListProperty<FacebookNam
     }
 }
 
-int FacebookPhotoInterfacePrivate::name_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
+QmlListIndex FacebookPhotoInterfacePrivate::name_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface) {
@@ -474,7 +474,7 @@ void FacebookPhotoInterfacePrivate::images_append(QQmlListProperty<FacebookPhoto
 }
 
 FacebookPhotoImageInterface * FacebookPhotoInterfacePrivate::images_at(QQmlListProperty<FacebookPhotoImageInterface> *list,
-                                                                       int index)
+                                                                       QmlListIndex index)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface
@@ -496,7 +496,7 @@ void FacebookPhotoInterfacePrivate::images_clear(QQmlListProperty<FacebookPhotoI
     }
 }
 
-int FacebookPhotoInterfacePrivate::images_count(QQmlListProperty<FacebookPhotoImageInterface> *list)
+QmlListIndex FacebookPhotoInterfacePrivate::images_count(QQmlListProperty<FacebookPhotoImageInterface> *list)
 {
     FacebookPhotoInterface *interface = qobject_cast<FacebookPhotoInterface *>(list->object);
     if (interface) {

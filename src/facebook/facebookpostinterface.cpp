@@ -458,7 +458,7 @@ void FacebookPostInterfacePrivate::to_append(QQmlListProperty<FacebookObjectRefe
 }
 
 FacebookObjectReferenceInterface * FacebookPostInterfacePrivate::to_at(QQmlListProperty<FacebookObjectReferenceInterface> *list,
-                                                                       int index)
+                                                                       QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -480,7 +480,7 @@ void FacebookPostInterfacePrivate::to_clear(QQmlListProperty<FacebookObjectRefer
     }
 }
 
-int FacebookPostInterfacePrivate::to_count(QQmlListProperty<FacebookObjectReferenceInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::to_count(QQmlListProperty<FacebookObjectReferenceInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
@@ -500,7 +500,7 @@ void FacebookPostInterfacePrivate::message_tags_append(QQmlListProperty<Facebook
 }
 
 FacebookNameTagInterface * FacebookPostInterfacePrivate::message_tags_at(QQmlListProperty<FacebookNameTagInterface> *list,
-                                                                         int index)
+                                                                         QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -522,7 +522,7 @@ void FacebookPostInterfacePrivate::message_tags_clear(QQmlListProperty<FacebookN
     }
 }
 
-int FacebookPostInterfacePrivate::message_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::message_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
@@ -542,7 +542,7 @@ void FacebookPostInterfacePrivate::properties_append(QQmlListProperty<FacebookPo
 }
 
 FacebookPostPropertyInterface * FacebookPostInterfacePrivate::properties_at(QQmlListProperty<FacebookPostPropertyInterface> *list,
-                                                                            int index)
+                                                                            QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -564,7 +564,7 @@ void FacebookPostInterfacePrivate::properties_clear(QQmlListProperty<FacebookPos
     }
 }
 
-int FacebookPostInterfacePrivate::properties_count(QQmlListProperty<FacebookPostPropertyInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::properties_count(QQmlListProperty<FacebookPostPropertyInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
@@ -584,7 +584,7 @@ void FacebookPostInterfacePrivate::actions_append(QQmlListProperty<FacebookPostA
 }
 
 FacebookPostActionInterface * FacebookPostInterfacePrivate::actions_at(QQmlListProperty<FacebookPostActionInterface> *list,
-                                                                       int index)
+                                                                       QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -606,7 +606,7 @@ void FacebookPostInterfacePrivate::actions_clear(QQmlListProperty<FacebookPostAc
     }
 }
 
-int FacebookPostInterfacePrivate::actions_count(QQmlListProperty<FacebookPostActionInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::actions_count(QQmlListProperty<FacebookPostActionInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
@@ -626,7 +626,7 @@ void FacebookPostInterfacePrivate::story_tags_append(QQmlListProperty<FacebookNa
 }
 
 FacebookNameTagInterface * FacebookPostInterfacePrivate::story_tags_at(QQmlListProperty<FacebookNameTagInterface> *list,
-                                                                       int index)
+                                                                       QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -648,7 +648,7 @@ void FacebookPostInterfacePrivate::story_tags_clear(QQmlListProperty<FacebookNam
     }
 }
 
-int FacebookPostInterfacePrivate::story_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::story_tags_count(QQmlListProperty<FacebookNameTagInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
@@ -668,7 +668,7 @@ void FacebookPostInterfacePrivate::with_tags_append(QQmlListProperty<FacebookObj
 }
 
 FacebookObjectReferenceInterface * FacebookPostInterfacePrivate::with_tags_at(QQmlListProperty<FacebookObjectReferenceInterface> *list,
-                                                                              int index)
+                                                                              QmlListIndex index)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface
@@ -690,7 +690,7 @@ void FacebookPostInterfacePrivate::with_tags_clear(QQmlListProperty<FacebookObje
     }
 }
 
-int FacebookPostInterfacePrivate::with_tags_count(QQmlListProperty<FacebookObjectReferenceInterface> *list)
+QmlListIndex FacebookPostInterfacePrivate::with_tags_count(QQmlListProperty<FacebookObjectReferenceInterface> *list)
 {
     FacebookPostInterface *interface = qobject_cast<FacebookPostInterface *>(list->object);
     if (interface) {
