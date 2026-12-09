@@ -685,12 +685,7 @@ bool ArbitraryRequestHandler::request(SocialNetworkInterface::RequestType reques
     QStringList queryItemKeys = queryItems.keys();
     foreach (const QString &key, queryItemKeys) {
         formattedQueryItems.append(
-#if (QT_VERSION >= QT_VERSION_CHECK(6, 0, 0))
-                    QPair<QString, QString>(key, queryItems.value(key).toString())
-#else
-                    qMakePair<QString, QString>(key, queryItems.value(key).toString())
-#endif
-                );
+                    QPair<QString, QString>(key, queryItems.value(key).toString()));
     }
 
     QUrl url(requestUri);
