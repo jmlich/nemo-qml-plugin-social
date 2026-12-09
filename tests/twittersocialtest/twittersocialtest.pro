@@ -1,5 +1,5 @@
 TARGET = twittersocialtest
-PREFIX = /opt/tests/nemo-qml-plugin-social-qt5/
+PREFIX = /opt/tests/nemo-qml-plugin-social-qt$${QT_MAJOR_VERSION}/
 
 QT = core gui network qml quick
 
